@@ -1,5 +1,7 @@
 # BoxSAM4Crack
 
+We will release the annotation software and the corresponding SAM model weights in this repository after the paper is accepted for publication.
+
 ## Annotation interface
 
 Select a model and an image folder, then draw a bounding box around a crack in the image preview. The controls on the right let you refine or confirm the resulting mask.
