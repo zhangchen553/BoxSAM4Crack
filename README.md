@@ -1,4 +1,4 @@
-# Crack-informed vision foundation model for converting bounding boxes into pixel-level masks
+# BoxSAM4Crack
 
 ## Annotation interface
 
